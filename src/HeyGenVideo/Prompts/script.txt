@@ -1,6 +1,19 @@
-Hej! Dette er en eksempel-tekst til HeyGen-video.
-Erstat indholdet med dit eget manuskript.
 
----
+Velkommen til modul nummer to.
 
-Du kan opdele scener med en linje der kun indeholder tre bindestreger, som vist ovenfor.
+Her tager vi for alvor hul på at få programmeret noget kunstig intelligens. Vi gør det på den måde, at vi integrerer kunstig intelligens enten i en eksisterende løsning eller i en ny løsning. Det afgørende er egentlig ikke, om løsningen er ny eller allerede findes. Det vigtige er, at kunstig intelligens indgår som en del af en større løsning. AI er altså ikke løsningen i sig selv, men en komponent i noget større.
+
+Det vil i høj grad matche den hverdag, mange af jer kommer til at arbejde i.
+
+Måden, vi griber det an på, er ved at kalde de AI-platforme, vi skal bruge. Det gør man typisk ved hjælp af det, der hedder en RESTful webservice. Derfor skal vi se på, hvordan man kalder den slags platforme helt generelt, og selvfølgelig også mere specifikt i forhold til at lave AI-bearbejdning af de data, vi sender afsted.
+
+Når vi arbejder med data og kunstig intelligens, så gør vi det næsten altid i formatet JSON. Derfor skal vi også blive rigtig skarpe til at arbejde med netop det format.
+
+Indholdet i modulet er en blanding af noget, du skal se og læse, noget teori, du skal tilegne dig, og så en del hands-on arbejde. Det er vigtigt, at du får arbejdet med øvelserne. Det er nemt nok at sidde og læse noget eller lytte til noget og tænke: “Det forstår jeg sagtens.” Men det er først, når du får det i fingrene, at du for alvor kan mærke, om det sidder fast eller ikke gør.
+
+Jeg har forsøgt at finde på nogle opgaver, som jeg tænker giver mening, og som også kan være sjove at arbejde med. Men hvis du selv synes, at der er noget andet inden for AI, der giver mere mening for dig, eller som du synes kunne være sjovere, så skal du endelig arbejde med det i stedet.
+
+Og husk, at du altid kan bruge tid på at møde mig, hvis du gerne vil have feedback på det, du har lavet. Jeg vil meget gerne se på det sammen med dig.
+
+God fornøjelse med modulet.
+

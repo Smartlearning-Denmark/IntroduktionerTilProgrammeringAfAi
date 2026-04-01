@@ -19,8 +19,8 @@ builder.Configuration
     .AddJsonFile($"appsettings.{builder.Environment.EnvironmentName}.json", optional: true, reloadOnChange: true)
     .AddEnvironmentVariables();
 
-if (builder.Environment.IsDevelopment())
-    builder.Configuration.AddUserSecrets(typeof(Program).Assembly, optional: true);
+// Console apps default to Production; load user secrets whenever present so HeyGen:ApiKey works with plain `dotnet run`.
+builder.Configuration.AddUserSecrets(typeof(Program).Assembly, optional: true);
 
 builder.Services.AddOptions<HeyGenSettings>()
     .Bind(builder.Configuration.GetSection("HeyGen"))
