@@ -1,0 +1,44 @@
+# Build
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]uild/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio / VS Code / Rider
+.vs/
+*.user
+*.userosscache
+*.suo
+*.rsuser
+.idea/
+*.sln.iml
+
+# Generated output from sample runs (under project trees)
+**/Output/
+
+# NuGet
+*.nupkg
+**/packages/*
+!**/packages/build/
+
+# Test
+[Tt]est[Rr]esult*/
+*.trx
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets and local overrides (never commit keys)
+appsettings.*.local.json
+*.secrets.json
+.env
+.env.*

@@ -1,0 +1,6 @@
+Hej! Dette er en eksempel-tekst til HeyGen-video.
+Erstat indholdet med dit eget manuskript.
+
+---
+
+Du kan opdele scener med en linje der kun indeholder tre bindestreger, som vist ovenfor.

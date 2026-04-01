@@ -1,0 +1,16 @@
+{
+  "segments": [
+    {
+      "speaker": "A",
+      "text": "Velkommen til vores podcast. Jeg er vært A."
+    },
+    {
+      "speaker": "B",
+      "text": "Og jeg er medvært B. Vi læser dette manuskript fra fil ved opstart."
+    },
+    {
+      "speaker": "A",
+      "text": "Erstat voice IDs i appsettings og sæt din API nøgle i user secrets."
+    }
+  ]
+}
