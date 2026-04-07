@@ -17,10 +17,8 @@ var builder = Host.CreateApplicationBuilder(new HostApplicationBuilderSettings
 builder.Configuration
     .AddJsonFile("appsettings.json", optional: false, reloadOnChange: true)
     .AddJsonFile($"appsettings.{builder.Environment.EnvironmentName}.json", optional: true, reloadOnChange: true)
-    .AddEnvironmentVariables();
-
-if (builder.Environment.IsDevelopment())
-    builder.Configuration.AddUserSecrets(typeof(Program).Assembly, optional: true);
+    .AddEnvironmentVariables()
+    .AddUserSecrets(typeof(Program).Assembly, optional: true);
 
 builder.Services.AddOptions<GeminiSettings>()
     .Bind(builder.Configuration.GetSection("Gemini"))

@@ -1,8 +1,14 @@
-Vers 1:
-Her er en enkel demo-tekst
-som du kan erstatte
-med dit eget indhold.
 
-Omkvæd:
-Lyria og Gemini
-laver musik til dig.
+I modul 3 skifter fokus i forhold til det foregående modul. Hvor AI tidligere indgik som en del af en større løsning, bliver AI nu den centrale del af løsningen. Det betyder, at modulet især handler om at udvikle en chatbot eller et andet chatbaseret interface, hvor brugeren kan skrive eller eventuelt tale med en AI og få svar tilbage.
+
+I modsætning til mere simple AI-kald, hvor man sender én besked og får ét svar, handler dette modul om at skabe en egentlig samtale. Når en bruger og en AI skal føre en dialog over flere beskeder, bliver det nødvendigt at holde styr på historikken i samtalen. AI’en skal vide, hvad der tidligere er blevet sagt, for at kunne fortsætte samtalen på en relevant og sammenhængende måde.
+
+Der er derfor to centrale elementer i at skabe en god samtale med kunstig intelligens. Det første er at formulere en god systemprompt. Systemprompten er den instruktion, der sætter rammerne for hele samtalen. Den er med til at bestemme, hvordan AI’en skal opføre sig, hvordan den skal svare, og hvilket grundlag den skal bruge i sine svar. Arbejdet med at formulere denne prompt kaldes prompt engineering.
+
+Det andet element er at sørge for, at AI’en får den rigtige kontekst med i samtalen. Det vil sige, at den både får adgang til relevant historik og det indhold, der er nødvendigt for at kunne svare godt videre. Dette kaldes context engineering og bliver behandlet nærmere i det næste modul.
+
+Selvom det nogle gange bliver sagt, at det ikke længere er så vigtigt at skrive gode prompts, gælder det især i situationer, hvor man selv bruger værktøjer som ChatGPT eller Copilot direkte. Når man derimod udvikler AI-løsninger, som skal bruges af mange mennesker, er det stadig meget vigtigt at arbejde grundigt med systemprompten. Den fungerer som en fælles instruktion, der er med til at sikre, at alle brugere får en god og ensartet oplevelse.
+
+Modulet har derfor to gennemgående spor. Det ene er det tekniske spor, hvor man arbejder med at bruge et API, der kan håndtere en længerevarende samtale med AI. Det andet er det indholdsmæssige spor, hvor man arbejder med at formulere de rigtige prompts og give AI’en det rette grundlag for at svare.
+
+Samlet set handler modul 3 om at bygge samtalebaserede AI-løsninger, hvor både den tekniske håndtering af samtalen og den sproglige styring af AI’en er afgørende for resultatet.
