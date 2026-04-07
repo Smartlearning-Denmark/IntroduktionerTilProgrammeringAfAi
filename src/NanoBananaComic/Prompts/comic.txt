@@ -1,1 +1,242 @@
-En enkelt tegneserie-side med 3 paneler i én sammenhængende illustration (venstre til højre), dansk humor, farverig stil, tydelige talebobler med kort dansk dialog. Ingen tekst uden for panelerne.
+## Tegneseriestribe i 6 billeder
+
+## Præcis tekst og indhold i hvert vindue
+
+Her er en meget konkret version, som en illustrator eller grafiker kan arbejde direkte ud fra.
+
+---
+
+### Vindue 1
+
+**Scene:**
+Et klasselokale eller et digitalt undervisningsrum. Underviseren står foran en stor skærm, hvor der står: “Modul 4”. På skærmen er også et simpelt chatbot-ikon med taleboble. Kursisten står ved siden af og lytter.
+
+**Personer:**
+
+* Underviser
+* Kursist
+* Chatbot vist på skærm
+
+**Ansigtsudtryk:**
+Underviseren er rolig og engageret. Kursisten er nysgerrig.
+
+**Tekst i overskrift/felt:**
+**“Vi arbejder videre med chatbotten”**
+
+**Taleboble – underviser:**
+“Her i modul 4 arbejder vi videre med vores chatbot.”
+
+**Taleboble – underviser, fortsat:**
+“Det er ikke fordi chatbotten er løsningen på alt. Den er bare en god måde at forstå teknologien på.”
+
+**Lille taleboble fra chatbot på skærmen:**
+“Hej! Jeg er et eksempel – ikke hele målet.”
+
+**Visuelle detaljer:**
+
+* Skærm med titel “Modul 4”
+* Chatbot-ikon med smilende ansigt
+* En pil fra underviser mod chatbotten
+
+---
+
+### Vindue 2
+
+**Scene:**
+Kursisten står og tænker. Over hovedet er en tankeboble med fire små mini-scener: kundeservice, dokumenter, undervisning og søgning i viden. Underviseren peger på tankeboblen.
+
+**Personer:**
+
+* Underviser
+* Kursist
+
+**Ansigtsudtryk:**
+Kursisten ser ud til at få en idé. Underviseren ser opmuntrende ud.
+
+**Tekst i overskrift/felt:**
+**“Det gælder ikke kun chatbots”**
+
+**Taleboble – underviser:**
+“Det, du lærer her i modul 4 – og også i modul 3 – kan bruges i mange andre sammenhænge.”
+
+**Taleboble – kursist:**
+“Så det handler egentlig om, hvordan man arbejder med sprogmodeller generelt?”
+
+**Taleboble – underviser:**
+“Præcis.”
+
+**Visuelle detaljer:**
+I tankeboblen kan der være små ikoner eller mini-billeder af:
+
+* En supportmedarbejder med headset
+* En mappe med dokumenter
+* En elev foran en computer
+* Et forstørrelsesglas over en database
+
+---
+
+### Vindue 3
+
+**Scene:**
+Underviseren står ved en tavle med overskriften “Modul 3”. Der er to store punkter med flueben:
+
+1. “Kald sprogmodellen i samtaletilstand”
+2. “Lav en god systemprompt”
+   Ved siden af ses en lille computerskærm, hvor chatbotten svarer fint.
+
+**Personer:**
+
+* Underviser
+* Kursist
+* Chatbot på skærm
+
+**Ansigtsudtryk:**
+Underviseren ser tilfreds ud. Kursisten nikker. Chatbotten ser “velfungerende” ud.
+
+**Tekst i overskrift/felt:**
+**“Det lærte vi i modul 3”**
+
+**Taleboble – underviser:**
+“I modul 3 fik vi styr på det tekniske og lærte at kalde sprogmodellen.”
+
+**Taleboble – underviser, fortsat:**
+“Og forhåbentlig fik du også lavet en god systemprompt.”
+
+**Taleboble – chatbot på skærmen:**
+“Jeg svarer på den måde, du har bedt mig om.”
+
+**Lille tekst på tavlen:**
+
+* “Samtaletilstand”
+* “Systemprompt”
+* “Styring af svar”
+
+---
+
+### Vindue 4
+
+**Scene:**
+Midt i billedet står kursisten med hænderne lidt opgivende oppe. Til venstre er en meget lille bunke dokumenter mærket “For lidt data”. Til højre er et enormt bjerg af dokumenter mærket “For meget data”. Over den lille bunke siger chatbotten noget usikkert. Ved det store bjerg ser chatbotten rundtosset ud.
+
+**Personer:**
+
+* Kursist
+* Chatbot
+* Eventuelt underviser i baggrunden
+
+**Ansigtsudtryk:**
+Kursisten ser forvirret ud. Chatbotten ser usikker ud til venstre og overvældet ud til højre.
+
+**Tekst i overskrift/felt:**
+**“Den store udfordring: den rigtige mængde data”**
+
+**Taleboble – kursist:**
+“Hvor svært kan det være? Vi giver da bare chatbotten nogle data.”
+
+**Taleboble – underviser:**
+“Det er faktisk en af de største udfordringer.”
+
+**Taleboble – chatbot ved ‘for lidt data’:**
+“Øh … jeg gætter lidt her.”
+
+**Lille effekttekst ved chatbot ved ‘for lidt data’:**
+“Hallucination” eller “upræcist svar”
+
+**Taleboble – chatbot ved ‘for meget data’:**
+“Jeg kan ikke holde fokus!”
+
+**Lille effekttekst ved det store datbjerg:**
+“For meget information”
+
+**Visuelle detaljer:**
+
+* Venstre side: 2-3 få dokumenter
+* Højre side: stort bjerg af mapper, pdf-ikoner og noter
+* Chatbotten kan vises to gange i samme billede for at illustrere begge problemer
+
+---
+
+### Vindue 5
+
+**Scene:**
+Underviseren holder en stor vægt eller en slider med markeringerne “For lidt”, “Passende” og “For meget”. Markøren står præcis i midten ved “Passende”. Chatbotten får en lille pakke dokumenter og ser nu fokuseret og selvsikker ud.
+
+**Personer:**
+
+* Underviser
+* Kursist
+* Chatbot
+
+**Ansigtsudtryk:**
+Underviseren ser forklarende ud. Kursisten forstår nu pointen. Chatbotten ser koncentreret og glad ud.
+
+**Tekst i overskrift/felt:**
+**“Vi skal ramme præcis rigtigt”**
+
+**Taleboble – underviser:**
+“Vi må ikke give for lidt. Vi må heller ikke give for meget.”
+
+**Taleboble – underviser, fortsat:**
+“Vi skal give chatbotten præcis den rigtige mængde relevant data.”
+
+**Taleboble – chatbot:**
+“Nu kan jeg finde fokus.”
+
+**Visuelle detaljer:**
+
+* Vægt eller kontrolpanel
+* Midterfelt markeret med grøn farve eller flueben
+* En lille stak udvalgte dokumenter med label: “Relevant viden”
+
+---
+
+### Vindue 6
+
+**Scene:**
+Et delt billede eller et laboratorieagtigt setup. Til venstre en traditionel database som et arkivskab mærket “Søg på ord, nøgler, kriterier”. Til højre en futuristisk vektordatabase med prikker, forbindelseslinjer og små tekststykker, mærket “Søg på betydning”. I baggrunden ses en sky/cloud med teksten “Cloud-platform”. Kursisten og underviseren står foran det hele.
+
+**Personer:**
+
+* Underviser
+* Kursist
+* Chatbot
+
+**Ansigtsudtryk:**
+Alle ser begejstrede og motiverede ud.
+
+**Tekst i overskrift/felt:**
+**“Vektordatabase: søgning på betydning”**
+
+**Taleboble – underviser:**
+“I en traditionel database søger man ofte på ord, nøgler eller kriterier.”
+
+**Taleboble – underviser, fortsat:**
+“I en vektordatabase søger man på betydning.”
+
+**Taleboble – kursist:**
+“Så sprogmodellen kan lettere finde de data, der passer til brugerens spørgsmål?”
+
+**Taleboble – underviser:**
+“Lige præcis. Det er både vigtigt, spændende og noget, vi prøver af i praksis.”
+
+**Lille taleboble – chatbot:**
+“Nu kan jeg finde de mest relevante svar.”
+
+**Lille tekst nederst i billedet:**
+“Teori + praksis på cloud-platform”
+
+**Afsluttende tekstboks:**
+**“God fornøjelse!”**
+
+---
+
+## Ekstra forslag til stil
+
+Tegneserien fungerer bedst, hvis den er:
+
+* enkel og pædagogisk
+* i klare farver
+* med én gennemgående underviser og én kursist
+* med chatbotten som venlig figur eller skærmkarakter
+* med tydelige kontraster mellem “for lidt data”, “for meget data” og “passende mængde data”
+
