@@ -2,15 +2,99 @@
   "segments": [
     {
       "speaker": "A",
-      "text": "Velkommen til vores podcast. Jeg er vært A."
+      "text": "Hej og velkommen. I dag dykker vi ned i modul 5, hvor det handler om AI-agenter."
     },
     {
       "speaker": "B",
-      "text": "Og jeg er medvært B. Vi læser dette manuskript fra fil ved opstart."
+      "text": "Ja, og det er faktisk et begreb, man kan møde i flere versioner. Der er ikke helt én fast definition endnu."
     },
     {
       "speaker": "A",
-      "text": "Erstat voice IDs i appsettings og sæt din API nøgle i user secrets."
+      "text": "Men sådan som vi arbejder med det her, så er en AI-agent et stykke software, der bruger kunstig intelligens til at løse en opgave."
+    },
+    {
+      "speaker": "B",
+      "text": "Og ikke bare løse den, men også nogle gange vurdere, om opgaven overhovedet skal løses, hvornår det skal ske, og hvordan det bedst gøres."
+    },
+    {
+      "speaker": "A",
+      "text": "Så det er altså mere end bare et script, der kører automatisk hver morgen klokken 8."
+    },
+    {
+      "speaker": "B",
+      "text": "Præcis. Det kan også være noget, der først bliver sat i gang, når en bruger skriver noget bestemt eller gør noget bestemt, og så vurderer AI'en, hvad næste skridt er."
+    },
+    {
+      "speaker": "A",
+      "text": "Når man arbejder med AI-agenter, så er der grundlæggende to måder at gribe det an på."
+    },
+    {
+      "speaker": "B",
+      "text": "Den ene er gennem en agentprotokol, der hedder MCP. Den gør det muligt for kunstig intelligens at udføre handlinger på andre servere."
+    },
+    {
+      "speaker": "A",
+      "text": "Så hvis man for eksempel har et API til en kundedatabase, et ordresystem eller et produktionsstyringssystem, så kan det pakkes ind i MCP."
+    },
+    {
+      "speaker": "B",
+      "text": "Og det smarte er, at agenten så kan kalde de forskellige services gennem et ensartet interface. Det gør integrationen meget nemmere."
+    },
+    {
+      "speaker": "A",
+      "text": "Det er lidt anderledes end når man bruger REST direkte, som vi har gjort tidligere. Der skal man kende hvert enkelt API ret præcist."
+    },
+    {
+      "speaker": "B",
+      "text": "Ja, og det kan hurtigt blive besværligt, især hvis man skal arbejde med mange forskellige API'er. Med MCP bliver måden at kalde dem på mere ens."
+    },
+    {
+      "speaker": "A",
+      "text": "I det her modul lærer du ikke at bygge MCP-servere selv. Det hører til i et andet fag."
+    },
+    {
+      "speaker": "B",
+      "text": "Til gengæld lærer du at bruge dem, og det er faktisk det vigtigste her. Der findes allerede rigtig mange MCP-servere, og flere systemer understøtter det allerede."
+    },
+    {
+      "speaker": "A",
+      "text": "Den anden måde at arbejde med agenter på er mere klassisk, hvor man stadig kalder en webservice, typisk via REST."
+    },
+    {
+      "speaker": "B",
+      "text": "Forskellen er bare, at her er det AI'en, der vurderer, om servicen skal kaldes, hvilken metode der skal bruges, hvilke parametre der skal sendes med, og hvad svaret skal bruges til bagefter."
+    },
+    {
+      "speaker": "A",
+      "text": "Så AI'en bliver ligesom den, der træffer beslutningen undervejs, i stedet for at alt er hårdt kodet på forhånd."
+    },
+    {
+      "speaker": "B",
+      "text": "Lige præcis. Og i modulet er det hele pakket ind i en chatbot, så det er nemt at afprøve i praksis."
+    },
+    {
+      "speaker": "A",
+      "text": "Det gør det også lettere at eksperimentere lidt og se, hvordan det egentlig fungerer, når sprogmodellen skal tage stilling til, om noget skal ske eller ikke skal ske."
+    },
+    {
+      "speaker": "B",
+      "text": "Så en vigtig del af arbejdet bliver faktisk at lege med det. Prøve ting af. Se hvad der påvirker, om en handling bliver udført, og hvordan modellen vælger."
+    },
+    {
+      "speaker": "A",
+      "text": "Men det handler ikke kun om at få det i fingrene. Der er også teori med i modulet, så du får en forståelse af protokollerne og mekanismerne bag."
+    },
+    {
+      "speaker": "B",
+      "text": "Og det er vigtigt, fordi så ved du ikke bare, at det virker. Du forstår også, hvorfor det virker."
+    },
+    {
+      "speaker": "A",
+      "text": "Så alt i alt: modul 5 handler om AI-agenter, om MCP, om servicekald og om at lade kunstig intelligens tage nogle af beslutningerne i et system."
+    },
+    {
+      "speaker": "B",
+      "text": "God fornøjelse med modulet, og god arbejdslyst."
     }
   ]
 }
